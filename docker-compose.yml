@@ -1,0 +1,79 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: starcoach
+      POSTGRES_PASSWORD: starcoach
+      POSTGRES_DB: starcoach
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U starcoach"]
+      interval: 5s
+      retries: 10
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      # Loopback only. Published broadly, this is an unauthenticated database on
+      # whatever wifi the laptop is joined to. The host form is here so `uv run
+      # uvicorn` outside compose still reaches it.
+      - "127.0.0.1:5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 10
+    ports:
+      # Loopback only, and this one matters more than the database: Redis holds
+      # the confirmation store, so anyone who can write to it can forge a human
+      # approval and walk straight through the human-in-the-loop gate.
+      - "127.0.0.1:6379:6379"
+
+  backend:
+    build: ./backend
+    env_file: backend/.env
+    environment:
+      # Inside the network the hosts are service names, not localhost.
+      DATABASE_URL: postgresql+asyncpg://starcoach:starcoach@db:5432/starcoach
+      REDIS_URL: redis://redis:6379
+      CORS_ORIGINS: '["http://localhost:5173"]'
+    # --forwarded-allow-ips lets uvicorn believe the X-Forwarded-For that nginx
+    # sets, so request.client.host is the real caller and the rate limit is per
+    # client rather than one bucket shared by everyone behind the proxy.
+    # ponytail: '*' because the nginx container's IP is assigned by Docker and
+    # not knowable here. Safe only while nothing but the proxy can reach this
+    # port - which is why it is published on loopback. Narrow it to the proxy's
+    # address the day this runs anywhere real.
+    command: >
+      sh -c "alembic upgrade head &&
+      uvicorn app.main:app --host 0.0.0.0 --port 8000 --forwarded-allow-ips='*'"
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    ports:
+      # Loopback: browsers reach the API through the frontend's /api proxy, so
+      # nothing outside this machine needs the backend port directly.
+      - "127.0.0.1:8001:8000"
+
+  worker:
+    build: ./backend
+    env_file: backend/.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://starcoach:starcoach@db:5432/starcoach
+      REDIS_URL: redis://redis:6379
+    # Ingestion is slow and costs money; it does not belong in a request thread.
+    command: arq app.worker.queue.WorkerSettings
+    depends_on:
+      backend: { condition: service_started }
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "5174:80"
+
+volumes:
+  pgdata:

@@ -1,0 +1,302 @@
+[
+  {
+    "question": "چطور می‌توانم از FFMPEG در پروژه لاراول خود روی لیارا استفاده کنم؟",
+    "source_url": "https://docs.liara.ir/paas/laravel/how-tos/use-ffmpeg-module/",
+    "title": "استفاده از ماژول FFMPEG در Laravel"
+  },
+  {
+    "question": "چطور می‌توانم در پروژه نکست‌جی‌اس خود به سرویس رابیت‌ام‌کیو متصل شوم؟",
+    "source_url": "https://docs.liara.ir/dbaas/rabbitmq/how-tos/connect-via-platform/nextjs/",
+    "title": "اتصال به RabbitMQ در برنامه‌های NextJS"
+  },
+  {
+    "question": "چطور می‌توانم اپ‌رایت را روی لیارا نصب و راه‌اندازی کنم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/appwrite/quick-start/",
+    "title": "راه‌اندازی سریع اپ رایت (Appwrite)"
+  },
+  {
+    "question": "چطور می‌توانم از طریق خط فرمان به دیتابیس MySQL لیارا وصل شوم؟",
+    "source_url": "https://docs.liara.ir/dbaas/mysql/how-tos/connect-via-cli/mysql/",
+    "title": "اتصال به دیتابیس MySQL با MySQL-CLI"
+  },
+  {
+    "question": "چطور می‌توانم در لیارا یک دیتابیس پستگرس برای پروژه‌ام بسازم؟",
+    "source_url": "https://docs.liara.ir/dbaas/postgresql/quick-setup/",
+    "title": "راه‌اندازی سریع دیتابیس PostgreSQL"
+  },
+  {
+    "question": "چطور می‌توانم سرعت یا هزینه استفاده از مدل‌های هوش مصنوعی را در لیارا مدیریت کنم؟",
+    "source_url": "https://docs.liara.ir/ai/details/performance-optimization/",
+    "title": "بهینه سازی عملکرد مدل ها"
+  },
+  {
+    "question": "چطور می‌توانم پروژه Vue خود را روی لیارا مستقر کنم؟",
+    "source_url": "https://docs.liara.ir/paas/vue/quick-start/",
+    "title": "استقرار سریع برنامه‌های Vue"
+  },
+  {
+    "question": "چرا در لاراول با خطای 419 مواجه می‌شوم و چطور آن را حل کنم؟",
+    "source_url": "https://docs.liara.ir/paas/laravel/fix-common-errors/419-page-expired/",
+    "title": "رفع خطای 419Page Expired در برنامه‌های Laravel"
+  },
+  {
+    "question": "چطور می‌توانم امنیت سایت خود را با تنظیم هدرهای HTTP در لیارا بالا ببرم؟",
+    "source_url": "https://docs.liara.ir/paas/angular/how-tos/set-http-security-headers/",
+    "title": "تنظیم هدرهای امنیتی HTTP"
+  },
+  {
+    "question": "چطور می‌توانم برنامه‌هایم را به‌گونه‌ای تنظیم کنم که فقط با هم در ارتباط باشند؟",
+    "source_url": "https://docs.liara.ir/paas/details/private-network/",
+    "title": "شبکه خصوصی"
+  },
+  {
+    "question": "چطور می‌توانم سطح دسترسی فایل‌های باکت را از عمومی به خصوصی تغییر دهم؟",
+    "source_url": "https://docs.liara.ir/object-storage/how-tos/change-access-level/",
+    "title": "سطح دسترسی باکت"
+  },
+  {
+    "question": "چطور می‌توانم سطح کاربری خود را در لیارا تغییر دهم؟",
+    "source_url": "https://docs.liara.ir/references/console/upgrade-user-level/",
+    "title": "ارتقا سطح حساب کاربری"
+  },
+  {
+    "question": "چطور می‌توانم ابزار CyberChef را روی لیارا راه‌اندازی و اجرا کنم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/cyberchef/quick-start/",
+    "title": "راه‌اندازی سریع برنامه‌های cyberchef"
+  },
+  {
+    "question": "چطور می‌توانم تنظیمات وب‌سرور Nginx را در پروژه‌های استاتیک لیارا تغییر دهم؟",
+    "source_url": "https://docs.liara.ir/paas/static/how-tos/customize-nginx/",
+    "title": "تنظیم Nginx در برنامه‌های Static"
+  },
+  {
+    "question": "چطور می‌توانم در پروژه جنگو از سرویس Imgproxy استفاده کنم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/imgproxy/how-tos/use-in-django/",
+    "title": "استفاده از Imgproxy در برنامه Django"
+  },
+  {
+    "question": "چطور می‌توانم برنامه Checkcle را در لیارا راه‌اندازی کنم و رمز ورود اولیه چیست؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/checkcle/quick-start/",
+    "title": "راه‌اندازی سریع برنامه‌های Checkcle"
+  },
+  {
+    "question": "چطور می‌توانم روی برنامه‌های PHP در لیارا اکستنشن جدید نصب کنم؟",
+    "source_url": "https://docs.liara.ir/paas/php/how-tos/install-new-extension/",
+    "title": "نصب یا به‌روزرسانی اکستنشن در برنامه‌های PHP"
+  },
+  {
+    "question": "چطور می‌توانم از طریق ترمینال به دیتابیس MariaDB در لیارا وصل شوم؟",
+    "source_url": "https://docs.liara.ir/dbaas/mariadb/how-tos/connect-via-cli/mysql/",
+    "title": "اتصال به دیتابیس MariaDB با MySQL-CLI"
+  },
+  {
+    "question": "برای ارسال ایمیل از طریق سرویس لیارا از چه پورتی باید استفاده کنم؟",
+    "source_url": "https://docs.liara.ir/email-server/details/ports/",
+    "title": "آشنایی با پورت‌های ایمیل‌سرور لیارا"
+  },
+  {
+    "question": "چطور می‌توانم منابع و پلن سرور مجازی خود را در لیارا تغییر دهم؟",
+    "source_url": "https://docs.liara.ir/iaas/details/change-plan/",
+    "title": "تغییر پلن سرور مجازی ابری در لیارا"
+  },
+  {
+    "question": "چطور می‌توانم در برنامه PHP به دیتابیس MSSQL در لیارا متصل شوم؟",
+    "source_url": "https://docs.liara.ir/dbaas/mssql/how-tos/connect-via-platform/php/",
+    "title": "اتصال به دیتابیس MSSQL در برنامه‌های PHP"
+  },
+  {
+    "question": "چطور می‌توانم نسخه پایتون پروژه‌ام را در لیارا تغییر دهم؟",
+    "source_url": "https://docs.liara.ir/paas/django/how-tos/choose-version/",
+    "title": "انتخاب نسخه Python"
+  },
+  {
+    "question": "چطور می‌توانم ابزار PgHero را روی لیارا برای مانیتورینگ دیتابیس نصب و راه‌اندازی کنم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/pghero/quick-start/",
+    "title": "راه‌اندازی سریع برنامه‌های PgHero"
+  },
+  {
+    "question": "چطور می‌توانم آبجکت نهایی خروجی هوش مصنوعی را بعد از پایان استریم ذخیره کنم؟",
+    "source_url": "https://docs.liara.ir/ai/cookbook/nodejs/stream-object-record-final-object/",
+    "title": "ثبت آبجکت نهایی پس از استریم در NodeJS با هوش مصنوعی"
+  },
+  {
+    "question": "چطور می‌توانم سایت وردپرسی‌ام را با استفاده از فایل‌های Duplicator به لیارا منتقل کنم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/wordpress/how-tos/duplicator/",
+    "title": "راه‌اندازی وردپرس با استفاده از بسته نصب آسان (Duplicator)"
+  },
+  {
+    "question": "چطور می‌توانم از قطع شدن برنامه‌ام هنگام آپدیت کردن جلوگیری کنم؟",
+    "source_url": "https://docs.liara.ir/paas/details/zero-downtime-deployment/",
+    "title": "استقرار بدون اختلال"
+  },
+  {
+    "question": "چطور می‌توانم مِترموست را در لیارا راه‌اندازی و نصب کنم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/mattermost/quick-start/",
+    "title": "راه‌اندازی سریع برنامه‌های Mattermost"
+  },
+  {
+    "question": "چطور می‌توانم هدرهای امنیتی را روی سایت‌ام در لیارا تنظیم کنم؟",
+    "source_url": "https://docs.liara.ir/paas/vue/how-tos/set-http-security-headers/",
+    "title": "تنظیم هدرهای امنیتی HTTP"
+  },
+  {
+    "question": "چرا در پروژه PHP با خطای بلاک شدن درخواست‌ها در مرورگر مواجه می‌شوم؟",
+    "source_url": "https://docs.liara.ir/paas/php/fix-common-errors/cors/",
+    "title": "رفع خطای CORS در برنامه‌های PHP"
+  },
+  {
+    "question": "چطور می‌توانم نسخه برنامه‌ای که روی لیارا مستقر شده را تغییر دهم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/activepieces/how-tos/choose-version/",
+    "title": "تغییر نسخه‌ی برنامه مستقر شده"
+  },
+  {
+    "question": "چطور می‌توانم برنامه Memos را روی لیارا نصب و راه‌اندازی کنم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/memos/quick-start/",
+    "title": "راه‌اندازی سریع برنامه‌های Memos"
+  },
+  {
+    "question": "چطور می‌توانم در لاراول به متغیرهای محیطی که در لیارا تنظیم کرده‌ام دسترسی پیدا کنم؟",
+    "source_url": "https://docs.liara.ir/paas/laravel/how-tos/set-envs/",
+    "title": "استفاده از متغیرهای محیطی"
+  },
+  {
+    "question": "چطور می‌توانم یک سایت ساخته شده با Jekyll را روی لیارا مستقر کنم؟",
+    "source_url": "https://docs.liara.ir/paas/static/related-apps/jekyll/",
+    "title": "استقرار برنامه‌های Jekyll در لیارا"
+  },
+  {
+    "question": "چطور می‌توانم یک برنامه پایتونی با FastAPI را روی لیارا مستقر کنم؟",
+    "source_url": "https://docs.liara.ir/paas/docker/related-apps/fastapi-mssql/",
+    "title": "اتصال به دیتابیس MSSQL در برنامه‌های FastAPI"
+  },
+  {
+    "question": "چطور باید لاراول را به دیتابیس MariaDB در لیارا متصل کنم؟",
+    "source_url": "https://docs.liara.ir/dbaas/mariadb/how-tos/connect-via-platform/laravel/",
+    "title": "اتصال به دیتابیس MariaDB در برنامه‌های Laravel"
+  },
+  {
+    "question": "چطور می‌توانم لاگ‌های برنامه Next.js خود را در لیارا ذخیره و مدیریت کنم؟",
+    "source_url": "https://docs.liara.ir/paas/nextjs/how-tos/set-logs/",
+    "title": "تنظیم لاگ‌ها"
+  },
+  {
+    "question": "چطور باید دیتابیس MySQL را به برنامه Node.js در لیارا متصل کنم؟",
+    "source_url": "https://docs.liara.ir/dbaas/mysql/how-tos/connect-via-platform/nodejs/",
+    "title": "اتصال به دیتابیس MySQL در برنامه‌های NodeJS"
+  },
+  {
+    "question": "چطور می‌توانم نسخه (Version) برنامه‌ای که قبلاً در لیارا مستقر کردم را تغییر دهم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/imgproxy/how-tos/choose-version/",
+    "title": "تغییر نسخه‌ی برنامه مستقر شده"
+  },
+  {
+    "question": "چطور می‌توانم محیط VS Code را روی لیارا برای کدنویسی آنلاین راه‌اندازی کنم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/vscode/quick-start/",
+    "title": "راه‌اندازی سریع برنامه‌های VSCode Server"
+  },
+  {
+    "question": "چطور باید فایل بک‌آپ دیتابیس را روی لیارا آپلود یا بازیابی کنم؟",
+    "source_url": "https://docs.liara.ir/dbaas/rabbitmq/how-tos/restore-backup/",
+    "title": "بازیابی فایل پشتیبان در دیتابیس"
+  },
+  {
+    "question": "چطور می‌توانم دیتابیس SQL Server را به پروژه NodeJS خود در لیارا وصل کنم؟",
+    "source_url": "https://docs.liara.ir/paas/nodejs/how-tos/connect-to-db/mssql/",
+    "title": "اتصال به دیتابیس MSSQL در برنامه‌های NodeJS"
+  },
+  {
+    "question": "چطور می‌توانم متغیرهای محیطی برنامه‌ام را در لیارا تنظیم یا مدیریت کنم؟",
+    "source_url": "https://docs.liara.ir/paas/details/envs/",
+    "title": "متغیرهای محیطی"
+  },
+  {
+    "question": "چطور خطاهای احتمالی در استفاده از سرویس هوش مصنوعی لیارا را مدیریت کنم؟",
+    "source_url": "https://docs.liara.ir/ai/ai-sdk-core/error-handling/",
+    "title": "مدیریت خطا در سرویس AI"
+  },
+  {
+    "question": "چطور می‌توانم فایل‌هایم را از یک دیسک به دیسک دیگر در لیارا منتقل کنم؟",
+    "source_url": "https://docs.liara.ir/paas/disks/move-files-to-other-disk/",
+    "title": "انتقال فایل از یک دیسک به دیسک دیگر"
+  },
+  {
+    "question": "چطور می‌توانم در لیارا یک پایگاه داده MySQL جدید ایجاد کنم؟",
+    "source_url": "https://docs.liara.ir/dbaas/mysql/quick-setup/",
+    "title": "راه‌اندازی سریع دیتابیس MySQL"
+  },
+  {
+    "question": "چطور می‌توانم نسخه برنامه‌ای که روی لیارا مستقر کرده‌ام را تغییر دهم؟",
+    "source_url": "https://docs.liara.ir/one-click-apps/freescout/how-tos/choose-version/",
+    "title": "تغییر نسخه‌ی برنامه مستقر شده"
+  },
+  {
+    "question": "چطور می‌توانم در پروژه‌های نکست‌جی‌اس با استفاده از سرور اکشن‌ها از هوش مصنوعی متن تولید کنم؟",
+    "source_url": "https://docs.liara.ir/ai/cookbook/rsc/generate-text/",
+    "title": "تولید متن با هوش مصنوعی با ساخت RSC"
+  },
+  {
+    "question": "چطور می‌توانم در پروژه نود جی‌اس یک وظیفه زمان‌بندی شده ایجاد کنم؟",
+    "source_url": "https://docs.liara.ir/paas/nodejs/how-tos/set-cron-job/",
+    "title": "تنظیم Cron Job"
+  },
+  {
+    "question": "چطور می‌توانم یک عضو، نقش یا دسترسی خاص را از تیم حذف کنم؟",
+    "source_url": "https://docs.liara.ir/references/team/delete-member/",
+    "title": "شیوه حذف یک مجوز، نقش یا عضو در تیم در لیارا"
+  },
+  {
+    "question": "چطور در لیارا دیتابیس پروژه‌ی جنگو را میگریت کنم؟",
+    "source_url": "https://docs.liara.ir/paas/flask/how-tos/connect-to-db/about/",
+    "title": "اتصال به دیتابیس"
+  },
+  {
+    "question": "برای انتخاب پلن مناسب سخت‌افزاری بر اساس نیاز برنامه باید چه ویژگی‌هایی را در نظر بگیرم؟",
+    "source_url": "https://docs.liara.ir/paas/details/plans/hardware-plans/",
+    "title": "آشنایی با منابع سخت‌افزاری لیارا"
+  },
+  {
+    "question": "چگونه می‌توانم پروژه ریمیکس (Remix) خود را در لیارا مستقر کنم؟",
+    "source_url": "https://docs.liara.ir/paas/nodejs/related-apps/remix/",
+    "title": "استقرار برنامه‌های Remix در لیارا"
+  },
+  {
+    "question": "چطور می‌توانم یک برنامه جنگو در لیارا بسازم؟",
+    "source_url": "https://docs.liara.ir/paas/django/how-tos/create-app/",
+    "title": "ساخت برنامه Django در لیارا"
+  },
+  {
+    "question": "چرا هنگام اجرای برنامه دات‌نت در لیارا با خطا مواجه می‌شوم؟",
+    "source_url": "https://docs.liara.ir/paas/dotnet/fix-common-errors/about/",
+    "title": "رفع خطاهای رایج در استقرار برنامه‌های NET."
+  },
+  {
+    "question": "چطور می‌توانم کاری کنم که هوش مصنوعی لیارا از اینترنت برای پاسخ‌دهی استفاده کند؟",
+    "source_url": "https://docs.liara.ir/ai/foundations/websearch/",
+    "title": "قابلیت جستجو در وب با هوش مصنوعی"
+  },
+  {
+    "question": "آیا امکان استفاده از FFMPEG در برنامه‌های پایتونی لیارا وجود دارد؟",
+    "source_url": "https://docs.liara.ir/paas/flask/how-tos/use-ffmpeg-module/",
+    "title": "استفاده از ماژول FFMPEG در Flask"
+  },
+  {
+    "question": "چطور می‌توانم لاگ‌ها یا خطاهای برنامه‌ام را در لیارا مشاهده کنم؟",
+    "source_url": "https://docs.liara.ir/paas/details/observations/software/",
+    "title": "گزارشات نرم‌افزاری"
+  },
+  {
+    "question": "چطور می‌توانم گیت‌هاب یا گیت‌لب را به لیارا برای استقرار خودکار وصل کنم؟",
+    "source_url": "https://docs.liara.ir/paas/cicd/about/",
+    "title": "CI/CD"
+  },
+  {
+    "question": "لیارا سرورهایش را در کدام شهر یا کشور میزبانی می‌کند؟",
+    "source_url": "https://docs.liara.ir/overview/data-centers/",
+    "title": "دیتاسنترهای لیارا"
+  },
+  {
+    "question": "چطور می‌توانم در برنامه Node.js به دیتابیس Redis لیارا متصل شوم؟",
+    "source_url": "https://docs.liara.ir/dbaas/redis/how-tos/connect-via-platform/nodejs/",
+    "title": "اتصال به دیتابیس Redis در برنامه‌های NodeJS"
+  }
+]

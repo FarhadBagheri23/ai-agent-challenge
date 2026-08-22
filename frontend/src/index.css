@@ -1,0 +1,215 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Vazirmatn for everything, JetBrains Mono for identifiers.
+ *
+ * Liara's own stack is `Nunito, "Yekan Bakh"`. Yekan Bakh is a commercial
+ * Fontiran face and cannot be redistributed in a repo, so this uses Vazirmatn:
+ * the closest open (SIL OFL) Persian variable font, same humanist-geometric
+ * skeleton, and it carries a Latin set good enough that Nunito is not needed
+ * beside it. One family instead of two is also one fewer download.
+ *
+ * Self-hosted through @fontsource, never a Google Fonts URL: a docs assistant
+ * for an Iranian cloud provider cannot depend on fonts.googleapis.com resolving.
+ */
+@import "@fontsource-variable/vazirmatn";
+@import "@fontsource-variable/jetbrains-mono";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ---------------------------------------------------------------------------
+ * Liara's palette, measured from the real product on 2026-08-21 - not guessed.
+ *
+ *   console.liara.ir   surface #181818, elevated #1F2027 / #23252D,
+ *                      brand #87FCC4 (94 text uses, and the primary button
+ *                      fill with #181818 on top), the tint rgb(135 252 196/13%)
+ *                      as the single most-used surface (82 uses), borders at
+ *                      rgb(255 255 255/13%) 2px, radii 4px and 12px, amber
+ *                      #FFC107 for warnings
+ *   liara.ir           the same brand over #EEEEEE, plus the signature
+ *                      gradient linear-gradient(92deg,#87FCC4,#28C1F5)
+ *
+ * One deliberate departure. #87FCC4 measures 14.16:1 on Liara's ink and
+ * 1.08:1 on Liara's own light grey - it is a fill colour, not a text colour.
+ * Light mode therefore keeps the mint for fills and uses #0B6B60 (5.51:1 on
+ * #EEEEEE) wherever the brand has to be read as text. Same hue, legible.
+ * ------------------------------------------------------------------------- */
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Vazirmatn Variable', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+    /* Liara's signature mint-to-sky sweep, kept as one token so the two places
+     * that use it (the brand mark and the streaming caret) cannot drift. */
+    --gradient-brand: linear-gradient(92deg, #87fcc4 0%, #28c1f5 98.77%);
+
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-warning: var(--warning);
+    --color-warning-foreground: var(--warning-foreground);
+    --color-brand: var(--brand);
+    --color-brand-foreground: var(--brand-foreground);
+    --color-brand-text: var(--brand-text);
+    --color-brand-tint: var(--brand-tint);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* console.liara.ir, and only that.
+ *
+ * This product is dark-only. Liara's console is dark, this assistant sits
+ * beside it, and one surface is one set of contrast numbers to be sure of
+ * instead of two. The light palette that used to live here is deleted rather
+ * than left unreachable.
+ *
+ * `.dark` is still applied to <html> in main.tsx and still carries the values,
+ * because shadcn's generated components use `dark:` variants that key off it.
+ * :root holds what `.dark` does not set.
+ */
+:root {
+    /* Liara uses 12px on cards and 4px on controls. Both, named. */
+    --radius: 0.75rem;
+    --radius-control: 4px;
+}
+
+.dark {
+    --background: #181818;
+    --foreground: #ffffff;
+    --card: #1f2027;
+    --card-foreground: #ffffff;
+    --popover: #23252d;
+    --popover-foreground: #ffffff;
+
+    --brand: #87fcc4;
+    --brand-foreground: #181818;
+    /* 14.16:1 on #181818 - on dark the fill colour reads perfectly as text. */
+    --brand-text: #87fcc4;
+    --brand-tint: rgb(135 252 196 / 13.3%);
+
+    --primary: #87fcc4;
+    --primary-foreground: #181818;
+    --secondary: #23252d;
+    --secondary-foreground: #ffffff;
+    --muted: #23252d;
+    --muted-foreground: #aaaaaa;
+    --accent: #23252d;
+    --accent-foreground: #ffffff;
+    --destructive: #ff6b6b;
+    --warning: #ffc107;
+    --warning-foreground: #181818;
+    --border: rgb(255 255 255 / 13.3%);
+    --input: rgb(255 255 255 / 13.3%);
+    --ring: #87fcc4;
+
+    --chart-1: #87fcc4;
+    --chart-2: #28c1f5;
+    --chart-3: #2ab2b1;
+    --chart-4: #ffc107;
+    --chart-5: #aaaaaa;
+
+    --sidebar: #1f2027;
+    --sidebar-foreground: #ffffff;
+    --sidebar-primary: #87fcc4;
+    --sidebar-primary-foreground: #181818;
+    --sidebar-accent: #23252d;
+    --sidebar-accent-foreground: #ffffff;
+    --sidebar-border: rgb(255 255 255 / 13.3%);
+    --sidebar-ring: #87fcc4;
+}
+
+@layer components {
+    /* The transcript scrolls; its scrollbar does not need to be furniture.
+     * In RTL it paints down the left edge, where it reads as a stray rule
+     * beside the answer rather than as a control.
+     *
+     * Only the painted track goes. Wheel, trackpad, touch, keyboard (PageUp,
+     * arrows, space) and scrollIntoView all still work, so nothing becomes
+     * unreachable - this is the treatment every chat UI uses. Do not put it on
+     * a container whose scrollability is not otherwise obvious. */
+    .scroll-invisible {
+        scrollbar-width: none;
+    }
+
+    .scroll-invisible::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        /* Persian needs the extra leading; 1.5 is cramped for its ascenders. */
+        line-height: 1.75;
+    }
+
+    html {
+        @apply font-sans;
+        /* The console's page wash: a barely-there lift behind the header. */
+        background: radial-gradient(87.68% 101.73% at 51.86% -0.36%, #21232f 0%, #181818 100%);
+    }
+
+    /* Latin identifiers inside Persian prose - `liara.json`, ENOENT, --platform.
+     * Persian is RTL and these are LTR, so they need isolation or the
+     * surrounding punctuation jumps to the wrong end of the token. */
+    code,
+    kbd,
+    samp {
+        @apply font-mono;
+        unicode-bidi: isolate;
+        direction: ltr;
+        font-size: 0.9em;
+    }
+
+    /* Every animation in this app is decorative. None of it should fight the
+     * reader who has asked their OS to stop moving things. */
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+    }
+}
